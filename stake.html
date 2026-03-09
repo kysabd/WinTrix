@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stake Casino Review & Bonus</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/casino-base.css">
+  <link rel="stylesheet" href="css/stake.css">
+  <link rel="stylesheet" href="css/disclaimer.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <link rel="stylesheet" href="css/casino.css">
+  <link rel="icon" href="/img/faviconx32.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx48.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx16.png" type="image/x-icon">
+</head>
+<script>
+  fetch('legal/legal.html')
+          .then(res => res.text())
+          .then(html => {
+            document.getElementById('footer-placeholder').innerHTML = html;
+          });
+</script>
+
+<body>
+
+<div id="header"></div>
+
+
+<section class="section casino-page stake-theme">
+  <div class="container">
+
+    <div class="casino-hero">
+      <img src="img/casino2.jpg" alt="Stake Casino">
+      <div class="casino-hero-info">
+        <h1>Stake Casino</h1>
+        <p>Популярное крипто-казино с мгновенными выплатами и live-играми.</p>
+
+        <div class="rating">
+          <div class="stars">★★★★★★★★★☆</div>
+          <span class="score">8.5 / 10</span>
+        </div>
+        <!-- ПРОМОКОД -->
+        <div class="promo-box">
+          <div class="promo-code">WINTRIX</div>
+          <div class="promo-hint">
+            Активируйте промокод при регистрации
+          </div>
+        </div>
+        <a href="https://stake.com/ru?c=WINTRIX" class="btn">Получить бонус на Stake</a>
+      </div>
+    </div>
+
+    <div class="casino-block">
+      <h2>🎁 Бонусы</h2>
+      <ul>
+        <li>Welcome-бонус для новых игроков</li>
+        <li>Rakeback до 10%</li>
+        <li>VIP-программа и еженедельные бонусы</li>
+      </ul>
+    </div>
+
+    <div class="casino-block">
+      <h2>✅ Плюсы</h2>
+      <ul>
+        <li>Мгновенные криптовыплаты</li>
+        <li>Live-казино и эксклюзивные игры</li>
+        <li>Отличная репутация</li>
+      </ul>
+    </div>
+
+    <div class="casino-block warning">
+      <h2>⚠️ Минусы</h2>
+      <ul>
+        <li>Нет фиатных валют</li>
+        <li>Требуется криптокошелёк</li>
+      </ul>
+    </div>
+
+    <div class="casino-cta">
+      <a href="https://stake.com/ru?c=WINTRIX" class="btn big">Получить бонус на Stake</a>
+    </div>
+
+    <div class="disclaimer">
+      18+ Gambling can be addictive. Play responsibly.
+      This website contains affiliate links.
+    </div>
+
+  </div>
+</section>
+<div id="footer-placeholder"></div>
+<script>
+  fetch('partials/header.html')
+          .then(response => response.text())
+          .then(data => {
+            document.getElementById('header').innerHTML = data;
+          });
+</script>
+
+</body>
+</html>

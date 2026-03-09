@@ -1,0 +1,112 @@
+/* ===== 1WIN PAGE ===== */
+
+.casino-page {
+    background: linear-gradient(180deg, #0b0b12, #141421);
+}
+
+/* HERO */
+.casino-hero {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.casino-hero img {
+    width: 320px;
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid #9b5cff;
+    box-shadow: 0 0 30px rgba(155, 92, 255, 0.6);
+}
+
+.casino-hero-info h1 {
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.casino-hero-info p {
+    color: #b5b5d6;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+/* RATING */
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 26px;
+}
+
+.stars {
+    color: #ffb400;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.score {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* BLOCKS */
+.casino-block {
+    background: linear-gradient(180deg, #141421, #0f0f1a);
+    border: 1px solid #242447;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.casino-block h2 {
+    margin-bottom: 16px;
+}
+
+.casino-block ul {
+    list-style: none;
+}
+
+.casino-block ul li {
+    padding-left: 26px;
+    margin-bottom: 10px;
+    position: relative;
+    color: #d6d6f0;
+}
+
+.casino-block ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #9b5cff;
+}
+
+/* WARNING BLOCK */
+.casino-block.warning ul li::before {
+    content: "⚠";
+    color: #ff6b6b;
+}
+
+/* CTA */
+.casino-cta {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.casino-cta .btn.big {
+    padding: 18px 48px;
+    font-size: 18px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+    .casino-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .casino-hero-info p {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,31 @@
+.promo-box {
+    margin: 28px 0 18px;
+    padding: 18px 22px;
+    background: linear-gradient(180deg, #151526, #0f0f1a);
+    border: 1px dashed #9b5cff;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.promo-label {
+    font-size: 13px;
+    color: #b5b5d6;
+    margin-bottom: 8px;
+}
+
+.promo-code {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #9b5cff;
+    background: #0b0b12;
+    padding: 10px 18px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.promo-hint {
+    font-size: 12px;
+    color: #8e8eb5;
+}

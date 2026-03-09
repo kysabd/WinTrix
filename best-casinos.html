@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Casinos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <link rel="icon" href="/img/faviconx32.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx48.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx16.png" type="image/x-icon">
+</head>
+<script>
+  fetch('legal/legal.html')
+          .then(res => res.text())
+          .then(html => {
+            document.getElementById('footer-placeholder').innerHTML = html;
+          });
+</script>
+
+<body>
+
+<div id="header"></div>
+
+<section class="best-casinos">
+  <div class="container">
+
+    <h2 class="section-title">🏆 Лучшие казино</h2>
+
+    <!-- TOP CASINO -->
+    <div class="casino-card featured">
+      <div class="casino-badge hot">🔥 Рекомендуем</div>
+
+      <div class="casino-content">
+        <img src="img/casino1.jpg" alt="1win" class="casino-logo">
+
+        <div class="casino-info">
+          <h3>1win</h3>
+          <p class="casino-desc">
+            Быстрые выплаты, щедрые бонусы и огромный выбор игр — идеальный выбор для игроков из СНГ.
+          </p>
+
+          <ul class="casino-features">
+            <li>✅ Выплаты: 5–15 минут</li>
+            <li>✅ Карты РФ / СНГ</li>
+            <li>✅ Проверено: 2024</li>
+          </ul>
+        </div>
+
+        <div class="casino-bonus">
+          <span class="bonus-percent">500%</span>
+          <span class="bonus-sum">до 100 000 ₽</span>
+
+          <a href="1win.html" class="casino-btn primary">
+            🎁 Забрать бонус
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ALTERNATIVE -->
+    <div class="casino-card">
+      <div class="casino-badge alt">💼 Альтернатива</div>
+
+      <div class="casino-content">
+        <img src="img/casino2.jpg" alt="Stake" class="casino-logo">
+
+        <div class="casino-info">
+          <h3>Stake</h3>
+          <p class="casino-desc">
+            Крипто-казино с мгновенными выплатами и честной системой ставок.
+          </p>
+
+          <ul class="casino-features">
+            <li>✅ Крипто-выплаты: мгновенно</li>
+            <li>✅ Работает с 2019 года</li>
+          </ul>
+        </div>
+
+        <div class="casino-bonus">
+          <!--  <span class="bonus-sum">$2000</span>
+            <span class="bonus-extra">+100 фриспинов</span> -->
+
+            <a href="stake.html" class="casino-btn">
+              Перейти + бонус
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- UP-X -->
+    <div class="casino-card">
+      <div class="casino-content">
+        <img src="img/casino3.jpg" alt="UP-X" class="casino-logo">
+
+        <div class="casino-info">
+          <h3>UP-X</h3>
+          <p class="casino-desc">
+            Уникальный формат прогрессивных игр.
+          </p>
+          <ul class="casino-features">
+            <li>✅ Быстрые раунды</li>
+          </ul>
+        </div>
+
+        <a href="upx.html" class="casino-btn">
+          Перейти + бонус
+        </a>
+      </div>
+    </div>
+
+    <!-- Lucky Bear -->
+    <div class="casino-card">
+      <div class="casino-content">
+        <img src="img/casino4.jpg" alt="Lucky Bear" class="casino-logo">
+
+        <div class="casino-info">
+          <h3>Lucky Bear</h3>
+          <p class="casino-desc">
+            Яркие слоты, частые пулы и минимальный депозит.
+          </p>
+
+          <ul class="casino-features">
+            <li>✅ Минимальный депозит: 250 ₽</li>
+          </ul>
+        </div>
+
+        <a href="lucky-bear.html" class="casino-btn">
+          Перейти + бонус
+        </a>
+      </div>
+    </div>
+
+    <!-- Slot Games -->
+    <div class="casino-card">
+      <div class="casino-content">
+        <img src="img/casino5.png" alt="Slot Games" class="casino-logo">
+
+        <div class="casino-info">
+          <h3>Slot Games</h3>
+          <p class="casino-desc">
+            Огромный выбор слотов, джекпоты и простая навигация.
+          </p>
+
+          <p class="casino-note">✨ Бонус: 100 фриспинов</p>
+        </div>
+
+        <a href="slot-games.html" class="casino-btn">
+          Перейти + бонус
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<div id="footer-placeholder"></div>
+<script>
+  fetch('partials/header.html')
+          .then(response => response.text())
+          .then(data => {
+            document.getElementById('header').innerHTML = data;
+          });
+</script>
+
+</body>
+</html>

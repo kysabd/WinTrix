@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinTrix Hub</title>
+    <meta name="description" content="Casino, sportsbook, slots and poker affiliate hub.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/legal.css">
+    <link rel="icon" href="img/faviconx32.png" type="image/x-icon">
+    <link rel="icon" href="img/faviconx48.png" type="image/x-icon">
+    <link rel="icon" href="img/faviconx16.png" type="image/x-icon">
+
+
+</head>
+
+<script>
+    fetch('legal/legal.html')
+        .then(res => res.text())
+        .then(html => {
+            document.getElementById('footer-placeholder').innerHTML = html;
+        });
+</script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.closest('.faq-item');
+
+                // закрываем остальные (по желанию)
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    if (i !== item) i.classList.remove('active');
+                });
+
+                item.classList.toggle('active');
+            });
+        });
+    });
+</script>
+
+
+
+<body>
+
+
+<div id="header"></div>
+
+
+<section class="hero">
+    <div class="container">
+        <h1>Премиальный игровой опыт</h1>
+        <p>Выберите категорию, чтобы изучить лучшие платформы.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cards">
+
+            <div class="card center">
+                <h3>Проверенные казино</h3>
+                <p>Список проверенных казино с щедрыми бонусами 🎰</p>
+                <a class="btn" href="best-casinos.html">Посмотреть список</a>
+            </div>
+
+            <div class="card center">
+                <h3>Партнёрство</h3>
+                <p>Сотрудничество с нами 💼</p>
+                <a class="btn" href="https://t.me/WINTRIX_SUPP">Открыть</a>
+            </div>
+
+            <!--  <div class="card center">
+                      <h3>Форум</h3>
+                  <p>Где игроки общаются 🔰</p>
+                  <a class="btn" href="slots.html">Открыть</a>
+              </div>  -->
+
+            <div class="card center">
+                <h3>WinTrix Telegram</h3>
+                <p>Самые горячие новости в мире iGaming 🔥</p>
+                <a class="btn" href="https://t.me/+3ECpXgbow0kwMmUy">Открыть</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+    <section class="why-wintrix">
+        <div class="container">
+            <h2>Почему выбирают <span>WinTrix</span>?</h2>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">🎯</div>
+                    <h3>Проверенные платформы</h3>
+                    <p>Мы отбираем только надёжные казино с лицензией и реальными выплатами.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">🎁</div>
+                    <h3>Актуальные бонусы</h3>
+                    <p>Все промокоды и бонусы регулярно обновляются и действительно работают.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">🔍</div>
+                    <h3>Честные обзоры</h3>
+                    <p>Мы не накручиваем рейтинги и показываем реальные плюсы и минусы.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">🛡</div>
+                    <h3>Ответственная игра</h3>
+                    <p>Мы поддерживаем принципы Responsible Gambling и 18+.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+<section class="section" id="best-casinos">
+    <div class="container">
+        <h2>🏆Лучшие Казино</h2>
+        <p>Откройте для себя лучшие онлайн-казино с самыми выгодными бонусами и функциями.</p>
+
+        <!-- 🔹 Карточка с картинкой и кнопкой -->
+        <div class="casino-wrapper">
+            <img src="img/Best-Casinos.png" alt="Top Casino" class="best-casino-img">
+
+            <!-- 🔹 Кнопка по центру под картинкой -->
+            <div class="btn-container">
+                <a class="btn" href="best-casinos.html">Открыть</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="casino-selection">
+    <div class="container">
+        <h2>Как мы отбираем <span>казино</span></h2>
+        <p class="section-subtitle">
+            В рейтинг попадают только платформы, прошедшие нашу многоэтапную проверку.
+        </p>
+
+        <div class="selection-steps">
+
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <h3>Лицензия и безопасность</h3>
+                <p>
+                    Проверяем наличие лицензии, SSL-шифрование и защиту данных игроков.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <h3>Честные выплаты</h3>
+                <p>
+                    Анализируем скорость выплат, комиссии и реальные отзывы игроков.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <h3>Бонусы без подвоха</h3>
+                <p>
+                    Оцениваем вейджер, лимиты и реальные условия отыгрыша бонусов.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">04</div>
+                <h3>Ассортимент игр</h3>
+                <p>
+                    Слоты, лайв-казино, спорт и провайдеры с проверенной репутацией.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">05</div>
+                <h3>Поддержка игроков</h3>
+                <p>
+                    Проверяем скорость ответа службы поддержки и доступность 24/7.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">06</div>
+                <h3>Ответственная игра</h3>
+                <p>
+                    Наличие лимитов, самоисключения и соблюдение принципов 18+.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="faq-section">
+    <div class="container">
+        <h2>Часто задаваемые <span>вопросы</span></h2>
+        <p class="faq-subtitle">
+            Мы собрали ответы на самые популярные вопросы о работе WinTrix.
+        </p>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    WinTrix — это казино?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Нет. WinTrix — это информационный портал и партнёрский сайт, который
+                        помогает игрокам выбрать надёжные игровые платформы.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Бесплатно ли пользоваться сайтом?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Да, использование WinTrix полностью бесплатное. Мы не требуем
+                        регистрации и не взимаем плату с пользователей.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Откуда берутся бонусы и промокоды?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Все бонусы предоставляются напрямую казино в рамках официальных
+                        партнёрских программ и регулярно проверяются нашей командой.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Можно ли доверять рейтингам?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Да. Рейтинги формируются на основе лицензии, выплат, условий бонусов,
+                        ассортимента игр и отзывов реальных игроков.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Есть ли возрастные ограничения?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Да. Пользоваться сайтами казино можно только лицам старше 18 лет.
+                        Мы поддерживаем принципы ответственной игры.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 WinTrix Hub</p>
+    </div>
+</footer>
+<div id="footer-placeholder"></div>
+
+<script>
+    fetch('partials/header.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('header').innerHTML = data;
+        });
+</script>
+
+
+</body>
+</html>

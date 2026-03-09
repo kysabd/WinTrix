@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1win Casino — Review & Bonus</title>
+
+  <!-- Основные стили проекта -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Стили страницы 1win -->
+  <link rel="stylesheet" href="css/1win.css">
+  <link rel="stylesheet" href="css/disclaimer.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <link rel="stylesheet" href="css/casino.css">
+  <link rel="icon" href="/img/faviconx32.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx48.png" type="image/x-icon">
+  <link rel="icon" href="/img/faviconx16.png" type="image/x-icon">
+</head>
+
+<script>
+  fetch('legal/legal.html')
+          .then(res => res.text())
+          .then(html => {
+            document.getElementById('footer-placeholder').innerHTML = html;
+          });
+</script>
+
+<body>
+
+<div id="header"></div>
+
+
+<section class="section casino-page">
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="casino-hero">
+      <img src="img/casino1.jpg" alt="1win Casino">
+      <div class="casino-hero-info">
+        <h1>1win Casino</h1>
+        <p>
+          Международная игровая платформа с казино, спортивными ставками,
+          live-играми и криптоплатежами.
+        </p>
+
+        <!-- Рейтинг -->
+        <div class="rating">
+          <div class="stars">
+            ★ ★ ★ ★ ★ ★ ★ ★ ☆ ☆
+          </div>
+          <span class="score">8 / 10</span>
+        </div>
+
+        <!-- ПРОМОКОД -->
+        <div class="promo-box">
+          <div class="promo-code">W1NTR1X</div>
+          <div class="promo-hint">
+            Активируйте промокод при регистрации
+          </div>
+        </div>
+
+        <a href="https://lknt.pro/28734e28" class="btn" target="_blank">
+          Получить бонус на 1win
+        </a>
+
+
+      </div>
+    </div>
+
+    <!-- БОНУСЫ -->
+    <div class="casino-block">
+      <h2>🎁 Бонусы для новых игроков</h2>
+      <ul>
+        <li>🎉 До <strong>500%</strong> бонуса на первые депозиты</li>
+        <li>💰 Бонус начисляется поэтапно (несколько депозитов)</li>
+        <li>⏱ Активация бонуса в течение 48 часов после регистрации</li>
+        <li>🎰 Подходит для слотов и казино-игр</li>
+      </ul>
+    </div>
+
+    <!-- ПЛЮСЫ -->
+    <div class="casino-block">
+      <h2>✅ Преимущества 1win</h2>
+      <ul>
+        <li>Большой выбор слотов и live-казино</li>
+        <li>Поддержка криптовалют</li>
+        <li>Быстрая регистрация</li>
+        <li>Мобильная версия и приложения</li>
+        <li>Регулярные акции и турниры</li>
+      </ul>
+    </div>
+
+    <!-- МИНУСЫ -->
+    <div class="casino-block warning">
+      <h2>⚠️ На что стоит обратить внимание</h2>
+      <ul>
+        <li>Смешанные отзывы</li>
+        <li>Вейджер х40</li>
+        <li>Минимальный депозит 5€</li>
+      </ul>
+    </div>
+
+    <!-- CTA -->
+    <div class="casino-cta">
+      <a href="https://lknt.pro/28734e28" class="btn big">Получить бонус на 1win</a>
+    </div>
+
+  </div>
+
+  <div class="disclaimer">
+    18+ Gambling can be addictive. Play responsibly.
+    This website contains affiliate links.
+  </div>
+
+</section>
+
+<div id="footer-placeholder"></div>
+<script>
+  fetch('partials/header.html')
+          .then(response => response.text())
+          .then(data => {
+            document.getElementById('header').innerHTML = data;
+          });
+</script>
+
+</body>
+</html>

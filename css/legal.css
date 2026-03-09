@@ -1,0 +1,94 @@
+.site-footer {
+    background: #0e0e18;
+    border-top: 1px solid #1f1f33;
+    font-size: 13px;
+    color: #8e8eb5;
+}
+
+/* Верх футера */
+.footer-top {
+    padding: 50px 0 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.4fr;
+    gap: 40px;
+}
+
+/* Бренд */
+.footer-brand .logo {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.footer-brand .logo span {
+    color: #9b5cff;
+}
+
+.footer-brand p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.age-badge {
+    display: inline-block;
+    background: #9b5cff;
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/* Ссылки */
+.footer-links h4,
+.footer-disclaimer h4 {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 8px;
+    color: #b5b5d6;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #9b5cff;
+}
+
+/* Дисклеймер */
+.footer-disclaimer p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Низ футера */
+.footer-bottom {
+    border-top: 1px solid #1f1f33;
+    padding: 18px 0;
+}
+
+.footer-bottom-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 12px;
+    color: #6f6fa3;
+}
+
+/* Адаптив */
+@media (max-width: 900px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+}
